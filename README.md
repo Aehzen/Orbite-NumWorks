@@ -117,35 +117,35 @@ A major development priority is keeping the interface smooth while minimizing me
 
 ### Software
 
-- [ ] Develop a lightweight native NumWorks interface.
+- [x] Develop a lightweight native NumWorks interface.
 - [ ] Implement an efficient on-screen keyboard with mathematical symbols.
-- [ ] Support progressive text rendering.
-- [ ] Implement compact vector-based scientific diagrams.
-- [ ] Optimize memory allocation and rendering performance.
+- [x] Support progressive text rendering.
+- [x] Implement compact vector-based scientific diagrams.
+- [x] Optimize memory allocation and rendering performance.
 - [ ] Integrate Orbite into the calculator's operating system.
 
 ### Communication
 
 - [ ] Establish reliable communication between the NumWorks and ESP32-C3.
 - [ ] Implement wireless communication between the ESP32-C3 and smartphone.
-- [ ] Develop a lightweight communication protocol.
-- [ ] Support streaming responses between devices.
+- [x] Develop a lightweight communication protocol.
+- [x] Support streaming responses between devices.
 - [ ] Handle connection failures and interrupted transmissions.
 
 ### AI Integration
 
-- [ ] Connect the smartphone to external AI services.
-- [ ] Send questions entered on the calculator.
+- [x] Connect the smartphone to external AI services.
+- [x] Send questions entered on the calculator.
 - [ ] Allow questions to be submitted directly from the smartphone.
 - [ ] Support photo-based questions and document input.
 - [ ] Forward generated responses to the NumWorks.
-- [ ] Support mathematical expressions and structured scientific output.
+- [x] Support mathematical expressions and structured scientific output.
 
 ### Hardware
 
 - [ ] Finalize the ESP32-C3 connection method.
 - [ ] Test communication on physical NumWorks N0120 hardware.
-- [ ] Evaluate memory usage and performance.
+- [x] Evaluate memory usage and performance.
 - [ ] Document hardware installation.
 - [ ] Validate the complete system on the calculator.
 
